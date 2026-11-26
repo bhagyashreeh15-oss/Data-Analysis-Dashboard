@@ -23,6 +23,13 @@ sales performance, discounting, and customer behaviour.
 transactions, average discount, average rating), net sales trend by year,
 month-on-month growth heat map, sales by category, city and store type.
 
+Sales Dashboard Image
+<img width="523" height="242" alt="Sales Dashboard Image" src="https://github.com/user-attachments/assets/3f02d88a-5974-46df-9020-8fa561632fba" />
+
+Customert Dashbaord
+<img width="440" height="259" alt="Csutomer Dashboard Image" src="https://github.com/user-attachments/assets/b9322e50-c33a-40b2-ab5b-a57ca2e5c64d" />
+
+
 **2. Customers Dashboard:** gender split, sales and transactions by city and
 gender, category performance by weekday, rating analysis, discount impact by
 quantity, and a category performance score.
